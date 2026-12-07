@@ -33,9 +33,12 @@ Toda la página está en `index.html`. Carga Chart.js y la fuente Inter desde CD
   - Mifel + CETES;
   - todo en CETES.
 
-### Datos actualizados a noviembre de 2026
-- Inflación de 3.62% (INEGI, 1ª quincena de octubre).
-- Tasa objetivo de Banxico de 6.25% (decisión del 5 de noviembre). CETES a 28 días se toma como ≈ 6.25%; la tasa de cada subasta semanal se confirma en cetesdirecto.
+### Datos actualizados a diciembre de 2026
+- Inflación de 3.96% (INEGI, 1ª quincena de noviembre).
+- Tasa objetivo de Banxico de 6.25% (decisión del 5 de noviembre; la próxima es el 17 de diciembre).
+- CETES a 28 días de 6.20% (subasta del 1 de diciembre, Banxico); la tasa cambia cada semana y se confirma en cetesdirecto.
+- Banco Plata: 8.5% en Ahorro Flexible con Plata+ (antes 10%).
+- Nu, Cajita 24/7: 6.25% desde el 1 de diciembre (antes 6.50%).
 - Retención de ISR de 0.90% anual sobre el saldo que exceda 5 UMA (Ley de Ingresos 2026).
 - Tope de $500,000 de la Cuenta Digital Mifel: arriba de esa cantidad el saldo no genera intereses.
 
